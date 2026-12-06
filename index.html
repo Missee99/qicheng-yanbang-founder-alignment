@@ -151,6 +151,12 @@ footer{padding:24px 0;color:#8e88a7;font-size:11px}
 .partnerBanner .btn{white-space:nowrap;flex-shrink:0}
 @media(max-width:780px){.moatGrid{grid-template-columns:1fr}.moatPrimary{padding:24px}.learnSection .partnerBanner{flex-direction:column;align-items:flex-start;padding:23px}.partnerBanner .btn{white-space:normal}.links{display:none}}
 
+
+/* Consistent vector icons: no missing glyphs or font-fallback rendering */
+.icon svg,.panIcon svg{width:24px;height:24px;stroke:#E9DFFF;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block;flex-shrink:0}
+.panIcon svg{width:22px;height:22px}
+.aiIconText{color:#E9DFFF;font-size:17px;font-weight:900;letter-spacing:.01em}
+.moatTag{color:#51327E}
 </style>
 </head>
 <body>
@@ -208,32 +214,32 @@ footer{padding:24px 0;color:#8e88a7;font-size:11px}
       </div>
       <div class="panoramaFlow">
         <article class="panStep">
-          <span class="panNo">01</span><div class="panIcon">◉</div>
+          <span class="panNo">01</span><div class="panIcon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v2 M12 20v2 M2 12h2 M20 12h2"/></svg></div>
           <h3>看清经营</h3><p>目标 · 现状 · 流程</p>
         </article>
         <span class="panArrow">→</span>
         <article class="panStep">
-          <span class="panNo">02</span><div class="panIcon">⌕</div>
+          <span class="panNo">02</span><div class="panIcon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg></div>
           <h3>找准真问题</h3><p>损耗 · 根因 · 机会</p>
         </article>
         <span class="panArrow">→</span>
         <article class="panStep">
-          <span class="panNo">03</span><div class="panIcon">✦</div>
+          <span class="panNo">03</span><div class="panIcon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
           <h3>选定场景</h3><p>价值 · 可行 · 可验</p>
         </article>
         <span class="panArrow">→</span>
         <article class="panStep">
-          <span class="panNo">04</span><div class="panIcon">⌘</div>
+          <span class="panNo">04</span><div class="panIcon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4 M15 2v4 M9 18v4 M15 18v4 M2 9h4 M2 15h4 M18 9h4 M18 15h4"/></svg></div>
           <h3>共创落地</h3><p>人机分工 · 真场景</p>
         </article>
         <span class="panArrow">→</span>
         <article class="panStep">
-          <span class="panNo">05</span><div class="panIcon">✓</div>
+          <span class="panNo">05</span><div class="panIcon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m5 12 5 5L20 7"/></svg></div>
           <h3>验证价值</h3><p>效果 · 复盘 · 取舍</p>
         </article>
         <span class="panArrow">→</span>
         <article class="panStep final">
-          <span class="panNo">06</span><div class="panIcon">↗</div>
+          <span class="panNo">06</span><div class="panIcon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 19 19 5 M9 5h10v10"/></svg></div>
           <h3>沉淀复制</h3><p>流程 · 知识 · 能力</p>
         </article>
       </div>
@@ -261,13 +267,13 @@ footer{padding:24px 0;color:#8e88a7;font-size:11px}
       </div>
       <div class="moatGrid">
         <article class="moatPrimary">
-          <div class="moatTag">第三层 · 企业专业能力</div>
+          <div class="moatTag">把专业经验变成组织能力</div>
           <h3>让专业经验，不再只留在少数人脑中。</h3>
           <p>在企业现场，与专业负责人一起梳理业务规则、判断方法、真实案例与特殊情况，让知识能被查到、正确理解，并进入实际工作。</p>
           <div class="moatSteps"><span>行业 Know-how</span><span>业务规则</span><span>专业判断</span><span>经验沉淀</span></div>
         </article>
         <article class="moatPrimary">
-          <div class="moatTag">第四层 · 经营成果与客户信任</div>
+          <div class="moatTag">以真实成果建立客户信任</div>
           <h3>不只做出 AI，更要证明它真的有用。</h3>
           <p>让真实用户完成真实任务，比较工作时间、质量、协作与采用情况；有用就继续改进和推广，不达标就及时调整。</p>
           <div class="moatSteps"><span>经营判断</span><span>组织改变</span><span>真实验证</span><span>长期信任</span></div>
@@ -287,11 +293,11 @@ footer{padding:24px 0;color:#8e88a7;font-size:11px}
         <p>从反复发生的工作问题入手，找出真正值得解决的卡点。</p>
       </div>
       <div class="grid g5">
-        <article class="card"><div class="icon">↻</div><h3>专业工作重复</h3><p>资料整理、初稿、核对占用专家时间。</p></article>
-        <article class="card"><div class="icon">⇄</div><h3>跨部门断点</h3><p>资料交接不完整、责任边界不清，工作常停在等待与确认。</p></article>
-        <article class="card"><div class="icon">◷</div><h3>任务靠人盯</h3><p>节点、反馈、承诺依赖记忆与催办，执行易失真。</p></article>
-        <article class="card"><div class="icon">⌘</div><h3>知识难沉淀</h3><p>经验散落在群消息、表格和个人脑中，难以复用。</p></article>
-        <article class="card"><div class="icon">AI</div><h3>试过 AI 但没落地</h3><p>有兴趣、有试点，但没有进入真正业务流程。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11a8 8 0 1 0-2.3 6"/><path d="M20 4v7h-7"/></svg></div><h3>专业工作重复</h3><p>资料整理、初稿、核对占用专家时间。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 7h17 M16 3l4 4-4 4 M21 17H4 M8 13l-4 4 4 4"/></svg></div><h3>跨部门断点</h3><p>资料交接不完整、责任边界不清，工作常停在等待与确认。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg></div><h3>任务靠人盯</h3><p>节点、反馈、承诺依赖记忆与催办，执行易失真。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4 M15 2v4 M9 18v4 M15 18v4 M2 9h4 M2 15h4 M18 9h4 M18 15h4"/></svg></div><h3>知识难沉淀</h3><p>经验散落在群消息、表格和个人脑中，难以复用。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><span class="aiIconText">AI</span></div><h3>试过 AI 但没落地</h3><p>有兴趣、有试点，但没有进入真正业务流程。</p></article>
       </div>
     </div>
   </section>
@@ -306,10 +312,10 @@ footer{padding:24px 0;color:#8e88a7;font-size:11px}
         <p>先定衡量标准，再用真实业务验证。</p>
       </div>
       <div class="grid g4">
-        <article class="card value"><div class="icon">✳</div><h3>专业生产力</h3><p>辅助整理、初稿、识别、初算与信息收集，让专业人员把时间留给判断与复核。</p><span class="num">01</span></article>
-        <article class="card value"><div class="icon">↗</div><h3>组织执行力</h3><p>让任务、责任人、节点与反馈更清晰，减少协同中的等待和遗漏。</p><span class="num">02</span></article>
-        <article class="card value"><div class="icon">▤</div><h3>组织知识力</h3><p>把分散资料、案例和经验变成团队可查、可学、可复用的知识资产。</p><span class="num">03</span></article>
-        <article class="card value"><div class="icon">◎</div><h3>经营判断力</h3><p>先看清事实，再决定先做什么、暂不做什么，降低盲目投入风险。</p><span class="num">04</span></article>
+        <article class="card value"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2v20 M2 12h20 M5 5l14 14 M19 5 5 19"/></svg></div><h3>专业生产力</h3><p>辅助整理、初稿、识别、初算与信息收集，让专业人员把时间留给判断与复核。</p><span class="num">01</span></article>
+        <article class="card value"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 19 19 5 M9 5h10v10"/></svg></div><h3>组织执行力</h3><p>让任务、责任人、节点与反馈更清晰，减少协同中的等待和遗漏。</p><span class="num">02</span></article>
+        <article class="card value"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8 M8 12h8 M8 16h6"/></svg></div><h3>组织知识力</h3><p>把分散资料、案例和经验变成团队可查、可学、可复用的知识资产。</p><span class="num">03</span></article>
+        <article class="card value"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>经营判断力</h3><p>先看清事实，再决定先做什么、暂不做什么，降低盲目投入风险。</p><span class="num">04</span></article>
       </div>
     </div>
   </section>
@@ -480,9 +486,9 @@ footer{padding:24px 0;color:#8e88a7;font-size:11px}
         <p>这里不只是学习 AI 的地方。我们希望把真实问题、行业经验、产品思考和现场交付连接起来。</p>
       </div>
       <div class="grid g3">
-        <article class="card"><div class="icon">▤</div><h3>实战学习</h3><p>围绕企业 AI 诊断、专业场景、产品共创和真实交付，持续分享来自业务现场的方法与复盘。</p><div class="measure"><span class="pill">真实场景</span><span class="pill">可复用方法</span></div></article>
-        <article class="card"><div class="icon">✳</div><h3>短期共创实践</h3><p>探索以五日共创为代表的短期实践形式：带着一个真实问题来，和团队一起做出可试用的成果。</p><div class="measure"><span class="pill">边学边做</span><span class="pill">成果可验证</span></div></article>
-        <article class="card"><div class="icon">↗</div><h3>开放共创伙伴</h3><p>期待企业家、FDE、产品经理、行业专家和技术伙伴，把专业判断、业务场景与 AI 结合起来。</p><div class="measure"><span class="pill">同行共创</span><span class="pill">彼此成就</span></div></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8 M8 12h8 M8 16h6"/></svg></div><h3>实战学习</h3><p>围绕企业 AI 诊断、专业场景、产品共创和真实交付，持续分享来自业务现场的方法与复盘。</p><div class="measure"><span class="pill">真实场景</span><span class="pill">可复用方法</span></div></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2v20 M2 12h20 M5 5l14 14 M19 5 5 19"/></svg></div><h3>短期共创实践</h3><p>探索以五日共创为代表的短期实践形式：带着一个真实问题来，和团队一起做出可试用的成果。</p><div class="measure"><span class="pill">边学边做</span><span class="pill">成果可验证</span></div></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 19 19 5 M9 5h10v10"/></svg></div><h3>开放共创伙伴</h3><p>期待企业家、FDE、产品经理、行业专家和技术伙伴，把专业判断、业务场景与 AI 结合起来。</p><div class="measure"><span class="pill">同行共创</span><span class="pill">彼此成就</span></div></article>
       </div>
       <div class="partnerBanner">
         <div>
@@ -505,9 +511,9 @@ footer{padding:24px 0;color:#8e88a7;font-size:11px}
         <p>企业 AI 不只要能运行，还要能被正确使用、复核、验收和维护。我们把边界与验证提前放进方案。</p>
       </div>
       <div class="grid g3">
-        <article class="card"><div class="icon">✓</div><h3>范围清楚</h3><p>先明确业务目标、输入资料、责任人、数据权限和不做什么，避免边做边扩。</p></article>
-        <article class="card"><div class="icon">◎</div><h3>人机有界</h3><p>AI 可以辅助整理、分析和生成；关键判断、审批和最终责任由授权人员承担。</p></article>
-        <article class="card"><div class="icon">▤</div><h3>结果可核验</h3><p>通过真实样本、人工复核、前后对比和实际使用反馈，判断是否值得继续投入。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m5 12 5 5L20 7"/></svg></div><h3>范围清楚</h3><p>先明确业务目标、输入资料、责任人、数据权限和不做什么，避免边做边扩。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>人机有界</h3><p>AI 可以辅助整理、分析和生成；关键判断、审批和最终责任由授权人员承担。</p></article>
+        <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8 M8 12h8 M8 16h6"/></svg></div><h3>结果可核验</h3><p>通过真实样本、人工复核、前后对比和实际使用反馈，判断是否值得继续投入。</p></article>
       </div>
       <div class="resultLegend">
         <div class="legend"><span class="dot ok"></span> 达标：继续复制</div>

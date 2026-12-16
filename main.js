@@ -295,6 +295,69 @@ menu.onclick=()=>{const on=links.classList.toggle('open');menu.setAttribute('ari
 links.onclick=$('.brand').onclick=closeMenu
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()})
 document.addEventListener('click',e=>{if(!e.target.closest('header'))closeMenu()})
+// Only a public Feishu form share link belongs here. This page never posts lead data.
+const LEAD_FORM_URL='https://ccnvqkwgbmid.feishu.cn/share/base/form/shrcna6ydnyVkmWXVYZqfy9vHrW'
+const LEAD_SOURCE_QUESTION='来源'
+const leadSources=new Map([
+ ['nav','首页导航'],['how','合作方式'],['faq','常见问题'],['contact','首次沟通'],
+ ['4','创始人分工'],['11','请款交接'],['14','客户选材'],['3','销售报价'],['7','工程检测'],
+ ['2','经营看板'],['10','项目工时'],['8','设计手册'],['9','投标核对'],
+ ['12','空间隔断'],['6','音乐教育'],['5','独立教育者']
+])
+function appointmentURL(code){
+ let url
+ try{url=new URL(LEAD_FORM_URL)}catch{return null}
+ if(url.protocol!=='https:'||url.username||url.password||url.port||
+    !/(^|\.)feishu\.cn$/.test(url.hostname)||
+    !/^\/share\/base\/form\/[A-Za-z0-9_-]+\/?$/.test(url.pathname))return null
+ // Never forward the page URL, referral text, or anything typed into the draft.
+ url.search=''
+ url.hash=''
+ if(LEAD_SOURCE_QUESTION && leadSources.has(code)){
+  url.searchParams.set('prefill_'+LEAD_SOURCE_QUESTION,'官网·'+leadSources.get(code))
+  url.searchParams.set('hide_'+LEAD_SOURCE_QUESTION,'1')
+ }
+ return url.href
+}
+function installAppointments(){
+ const privacy=$('#appointmentPrivacy')
+ for(const draftButton of $$('[data-start],[data-open]')){
+  const code=draftButton.dataset.start||draftButton.dataset.open
+  const href=appointmentURL(code)
+  if(!href)continue
+  const link=document.createElement('a')
+  link.href=href
+  link.rel='noopener noreferrer'
+  link.target='_blank'
+  link.className=draftButton.className+' appointment'
+  link.textContent='预约沟通'
+  link.title='在新窗口打开栖城焱邦的飞书预约表单'
+  link.setAttribute('aria-describedby',privacy.id)
+  link.addEventListener('click',closeMenu)
+  privacy.hidden=false
+  if(code==='nav'||code==='contact'){
+   draftButton.replaceWith(link)
+   continue
+  }
+  let actions=draftButton.closest('.actions')
+  if(!actions){
+   actions=document.createElement('div')
+   actions.className='actions'
+   draftButton.before(actions)
+   actions.append(draftButton)
+  }
+  actions.classList.add('appointment-options')
+  actions.prepend(link)
+  draftButton.className='link'
+  draftButton.textContent='写草稿'
+  draftButton.setAttribute('aria-haspopup','dialog')
+  const notice=document.createElement('small')
+  notice.className='appointment-note'
+  notice.textContent=privacy.textContent
+  actions.after(notice)
+ }
+}
+installAppointments()
 const screenBox=$('#screen'),movie=$('video')
 const formats=[
  {src:movie.getAttribute('src'),poster:movie.getAttribute('poster'),title:'横版'},

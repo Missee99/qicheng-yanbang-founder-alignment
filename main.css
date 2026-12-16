@@ -223,3 +223,16 @@ body:has(dialog[open]){overflow:hidden}
 #filmStory p{font-size:1rem}
 @media(max-width:545px){#screen{padding:.6rem .85rem}#screen video,#screen.portrait video{max-height:calc(96dvh - 164px)}#screen .filmInfo{gap:.4rem}#screen .filmInfo a,#screen .filmInfo button{font-size:.94rem}#screen .row{font-size:1rem}#screen.portrait video{height:auto;width:min(100%,calc((96dvh - 164px)*9/16))}}
 @media(max-height:540px) and (orientation:landscape){#screen{max-width:95vw;max-height:97dvh;padding:.25rem 1rem}#screen .row{margin-bottom:0}#screen video{max-height:calc(97dvh - 104px)}#screen.portrait video{max-height:calc(97dvh - 104px);height:calc(97dvh - 104px)}}
+
+/* Appointment links use the existing button hierarchy. */
+.appointment{white-space:nowrap}
+.appointment-options{gap:.3rem clamp(.8rem,1.65vw,1.5rem)}
+.appointment-note{display:block;margin-top:.65rem;line-height:1.6;text-wrap:pretty}
+.appointment-options .link{min-height:44px}
+#formbox>small{display:block;margin-top:.85rem}
+@media(max-width:386px){
+ .appointment-options{column-gap:.76rem}
+ .appointment-options .appointment{padding-inline:.84rem}
+ .appointment-options .link{font-size:.94rem}
+}
+@media print{.appointment-note,.appointment{display:none!important}}
